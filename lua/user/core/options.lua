@@ -16,20 +16,20 @@ lvim.builtin.alpha.dashboard.section.header.val = {
 
 lvim.builtin.alpha.dashboard.section.footer.val = require 'alpha.fortune' ()
 
--- lvim.colorscheme = "gotham"
+lvim.colorscheme = "gotham"
 -- lvim.colorscheme = "tokyonight-night"
 -- lvim.colorscheme = "tokyodark"
 -- lvim.colorscheme = "everforest"
 -- lvim.colorscheme = "gruvbox"
-lvim.colorscheme = "neofusion"
+-- lvim.colorscheme = "neofusion"
 -- lvim.colorscheme = "nightfox"
 
 -- format on save
-lvim.format_on_save.enabled = false
+lvim.format_on_save.enabled = true
 
-vim.opt.tabstop = 4 -- inserts 4 spaces for a tab
+vim.opt.tabstop = 4                       -- inserts 4 spaces for a tab
 vim.opt.clipboard = "unnamed,unnamedplus" -- allows neovim to access the system clipboard
-vim.opt.termguicolors = true -- sets term gui colors
+vim.opt.termguicolors = true              -- sets term gui colors
 vim.opt.fillchars = { eob = ' ' }
 
 
