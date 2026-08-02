@@ -1,3 +1,4 @@
+require("user.lsp.config")
 require("user.lsp.addons.lsp_signature")
 require("user.lsp.servers.clangd")
 require("user.lsp.servers.pyright")
