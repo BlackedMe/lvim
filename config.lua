@@ -30,7 +30,7 @@ lvim.plugins = {
 
   { 'CRAG666/code_runner.nvim' },
 
-  { "danymat/neogen" },
+  { 'danymat/neogen' },
 
   {
     'lervag/vimtex',
