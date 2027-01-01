@@ -1,7 +1,7 @@
 local formatters = require "lvim.lsp.null-ls.formatters"
 formatters.setup {
   {
-    name = "prettier",
+    name = "prettierd",
     filetypes = { "html", "css", "javascript", "typescript" },
   }
 }
